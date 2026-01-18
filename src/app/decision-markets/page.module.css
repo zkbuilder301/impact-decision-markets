@@ -1,0 +1,749 @@
+.main {
+  min-height: 100vh;
+  padding-top: 100px;
+  padding-bottom: var(--spacing-3xl);
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-xl);
+}
+
+/* Page Header */
+.pageHeader {
+  text-align: center;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.pageTitle {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: var(--spacing-md);
+}
+
+.pageDescription {
+  font-size: 1.125rem;
+  color: var(--color-text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.connected {
+  color: var(--color-success);
+  font-weight: 600;
+}
+
+.warningBanner {
+  background: rgba(245, 158, 11, 0.15);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md) var(--spacing-lg);
+  text-align: center;
+  color: #f59e0b;
+  margin-bottom: var(--spacing-xl);
+}
+
+/* Proposal Grid */
+.proposalGrid {
+  margin-bottom: var(--spacing-xl);
+}
+
+.proposalCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--spacing-md);
+}
+
+.proposalCard {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.proposalCard:hover {
+  border-color: var(--border-color-hover);
+  transform: translateY(-2px);
+}
+
+.proposalCard.active {
+  border-color: var(--color-primary);
+  background: rgba(139, 92, 246, 0.1);
+}
+
+.proposalIcon {
+  font-size: 1.5rem;
+}
+
+.proposalInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.proposalCategoryBadge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.25rem 0.75rem;
+  background: rgba(139, 92, 246, 0.2);
+  color: var(--color-primary);
+  border-radius: var(--radius-full);
+  width: fit-content;
+}
+
+.proposalMainTitle {
+  font-size: 1.25rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.proposalDetailCard {
+  padding: var(--spacing-lg);
+}
+
+/* Balance Row */
+.balanceRow {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: rgba(139, 92, 246, 0.1);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--spacing-md);
+  font-size: 0.875rem;
+}
+
+.balanceValue {
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+/* Order Type Toggle */
+.orderTypeToggle {
+  display: flex;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-xs);
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.orderTypeBtn {
+  flex: 1;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.orderTypeBtn.buyActive {
+  background: var(--color-success);
+  color: var(--color-text-primary);
+}
+
+.orderTypeBtn.sellActive {
+  background: var(--color-error);
+  color: var(--color-text-primary);
+}
+
+.totalRow {
+  border-top: 1px solid var(--border-color);
+  margin-top: var(--spacing-sm);
+  padding-top: var(--spacing-md);
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.txStatus {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-md);
+  background: rgba(139, 92, 246, 0.15);
+  color: var(--color-primary);
+  text-align: center;
+  margin-bottom: var(--spacing-md);
+  font-size: 0.875rem;
+}
+
+.txStatus.success {
+  background: rgba(34, 197, 94, 0.15);
+  color: var(--color-success);
+}
+
+.txLink {
+  display: block;
+  text-align: center;
+  margin-top: var(--spacing-md);
+  color: var(--color-primary);
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+
+.txLink:hover {
+  text-decoration: underline;
+}
+
+/* View Toggle */
+.viewToggle {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-2xl);
+  padding: var(--spacing-xs);
+  background: var(--glass-bg);
+  border-radius: var(--radius-lg);
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.viewButton {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-lg);
+  background: transparent;
+  border: none;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.viewButton.active {
+  background: var(--gradient-primary);
+  color: var(--color-text-primary);
+}
+
+.proposalCount {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.125rem 0.5rem;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+}
+
+.viewButton.active .proposalCount {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Main Grid */
+.mainGrid {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: var(--spacing-xl);
+}
+
+/* Proposals Section */
+.proposalsSection {
+  min-width: 0;
+}
+
+.proposalsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.proposalCard {
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.proposalCard.selected {
+  border-color: var(--color-primary);
+}
+
+.proposalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-md);
+}
+
+.proposalCategory {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.25rem 0.75rem;
+  background: rgba(139, 92, 246, 0.2);
+  color: var(--color-primary);
+  border-radius: var(--radius-full);
+}
+
+.proposalTime {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.proposalTitle {
+  font-size: 1.25rem;
+  margin-bottom: var(--spacing-sm);
+  line-height: 1.3;
+}
+
+.proposalDesc {
+  font-size: 0.9375rem;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-lg);
+  line-height: 1.5;
+}
+
+.priceComparison {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.priceBox {
+  flex: 1;
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.passPrice {
+  background: rgba(34, 197, 94, 0.1);
+  border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+.failPrice {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.priceBox.winner {
+  border-width: 2px;
+}
+
+.passPrice.winner {
+  border-color: var(--color-success);
+  box-shadow: 0 0 20px rgba(34, 197, 94, 0.3);
+}
+
+.failPrice.winner {
+  border-color: var(--color-error);
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.3);
+}
+
+.priceLabel {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: var(--spacing-xs);
+}
+
+.passPrice .priceLabel {
+  color: var(--color-success);
+}
+
+.failPrice .priceLabel {
+  color: var(--color-error);
+}
+
+.priceValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.vsIndicator {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.consensusBar {
+  display: flex;
+  height: 4px;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  margin-bottom: var(--spacing-md);
+}
+
+.passBar {
+  background: var(--color-success);
+  transition: width var(--transition-base);
+}
+
+.failBar {
+  background: var(--color-error);
+  transition: width var(--transition-base);
+}
+
+.proposalMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+}
+
+.volume {
+  color: var(--color-text-muted);
+}
+
+.consensus {
+  font-weight: 600;
+}
+
+.passConsensus {
+  color: var(--color-success);
+}
+
+.failConsensus {
+  color: var(--color-error);
+}
+
+.outcomeTag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+}
+
+.passOutcome {
+  background: rgba(34, 197, 94, 0.2);
+  color: var(--color-success);
+}
+
+.failOutcome {
+  background: rgba(239, 68, 68, 0.2);
+  color: var(--color-error);
+}
+
+/* Trading Section */
+.tradingSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.chartCard,
+.consensusCard,
+.tradeCard {
+  padding: var(--spacing-lg);
+}
+
+.cardTitle {
+  font-size: 1rem;
+  margin-bottom: var(--spacing-lg);
+}
+
+.chartHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-md);
+}
+
+.chartLegend {
+  display: flex;
+  gap: var(--spacing-md);
+  font-size: 0.75rem;
+}
+
+.legendPass {
+  color: var(--color-success);
+}
+
+.legendFail {
+  color: var(--color-error);
+}
+
+.chartContainer {
+  margin: 0 -var(--spacing-md);
+}
+
+/* Consensus Card */
+.consensusDisplay {
+  text-align: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+.consensusResult {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: var(--spacing-xs);
+}
+
+.consensusResult.passConsensus {
+  color: var(--color-success);
+}
+
+.consensusResult.failConsensus {
+  color: var(--color-error);
+}
+
+.consensusStrength {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+}
+
+.consensusExplainer {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  text-align: center;
+  margin-bottom: var(--spacing-lg);
+  line-height: 1.5;
+}
+
+.consensusMeter {
+  margin-top: var(--spacing-md);
+}
+
+.meterLabels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-bottom: var(--spacing-sm);
+}
+
+.meterLabels span:first-child {
+  color: var(--color-error);
+}
+
+.meterLabels span:last-child {
+  color: var(--color-success);
+}
+
+.meterTrack {
+  position: relative;
+  height: 8px;
+  background: linear-gradient(90deg, var(--color-error) 0%, var(--color-success) 100%);
+  border-radius: var(--radius-full);
+  opacity: 0.3;
+}
+
+.meterFill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-error) 0%, var(--color-success) 100%);
+  border-radius: var(--radius-full);
+  opacity: 1;
+}
+
+.meterIndicator {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 16px;
+  height: 16px;
+  background: var(--color-text-primary);
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Trade Card */
+.tradeToggle {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-lg);
+}
+
+.tradeButton {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-md);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text-secondary);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.tradeButton:hover {
+  border-color: var(--border-color-hover);
+}
+
+.tradeButton.passActive {
+  background: rgba(34, 197, 94, 0.15);
+  border-color: var(--color-success);
+  color: var(--color-success);
+}
+
+.tradeButton.failActive {
+  background: rgba(239, 68, 68, 0.15);
+  border-color: var(--color-error);
+  color: var(--color-error);
+}
+
+.tokenPrice {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.tradeInfo {
+  margin-bottom: var(--spacing-lg);
+}
+
+.tokenExplainer {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  background: rgba(255, 255, 255, 0.03);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+  line-height: 1.5;
+}
+
+.inputGroup {
+  margin-bottom: var(--spacing-lg);
+}
+
+.inputLabel {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin-bottom: var(--spacing-sm);
+}
+
+.inputWrapper {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.inputPrefix {
+  padding: var(--spacing-md);
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: var(--spacing-md);
+  padding-left: 0;
+  color: var(--color-text-primary);
+  font-size: 1rem;
+  font-weight: 600;
+  outline: none;
+}
+
+.tradeSummary {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--spacing-sm) 0;
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.summaryValue {
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
+
+.positive {
+  color: var(--color-success);
+}
+
+.negative {
+  color: var(--color-error);
+}
+
+/* How It Works */
+.howItWorks {
+  margin-top: var(--spacing-3xl);
+}
+
+.howItWorksCard {
+  padding: var(--spacing-2xl);
+}
+
+.sectionTitle {
+  font-size: 1.75rem;
+  text-align: center;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.stepsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-xl);
+}
+
+.step {
+  text-align: center;
+}
+
+.stepIcon {
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.stepTitle {
+  font-size: 1rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.stepDesc {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .mainGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .tradingSection {
+    order: -1;
+  }
+  
+  .stepsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 var(--spacing-md);
+  }
+  
+  .priceComparison {
+    flex-direction: column;
+  }
+  
+  .vsIndicator {
+    transform: rotate(90deg);
+  }
+  
+  .stepsGrid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}

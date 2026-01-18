@@ -1,0 +1,113 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  font-weight: 600;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  position: relative;
+  overflow: hidden;
+}
+
+.button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  transition: opacity var(--transition-base);
+}
+
+.button:hover::before {
+  opacity: 1;
+  animation: shimmer 1s ease infinite;
+}
+
+/* Sizes */
+.sm {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+.md {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+}
+
+.lg {
+  padding: 1rem 2rem;
+  font-size: 1.125rem;
+}
+
+/* Variants */
+.primary {
+  background: var(--gradient-primary);
+  color: var(--color-text-primary);
+  box-shadow: 0 4px 20px var(--color-primary-glow);
+}
+
+.primary:hover {
+  box-shadow: 0 6px 30px var(--color-primary-glow);
+}
+
+.secondary {
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  color: var(--color-text-primary);
+  border: 1px solid var(--glass-border);
+}
+
+.secondary:hover {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 20px var(--color-primary-glow);
+}
+
+.ghost {
+  background: transparent;
+  color: var(--color-text-secondary);
+  border: 1px solid transparent;
+}
+
+.ghost:hover {
+  color: var(--color-text-primary);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.success {
+  background: var(--color-success);
+  color: var(--color-text-primary);
+  box-shadow: 0 4px 20px var(--color-success-glow);
+}
+
+.success:hover {
+  box-shadow: 0 6px 30px var(--color-success-glow);
+}
+
+.danger {
+  background: var(--color-error);
+  color: var(--color-text-primary);
+  box-shadow: 0 4px 20px var(--color-error-glow);
+}
+
+.danger:hover {
+  box-shadow: 0 6px 30px var(--color-error-glow);
+}
+
+/* States */
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

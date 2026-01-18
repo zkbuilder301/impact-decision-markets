@@ -1,0 +1,764 @@
+.main {
+  min-height: 100vh;
+  padding-top: 100px;
+  padding-bottom: var(--spacing-3xl);
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-xl);
+}
+
+/* Page Header */
+.pageHeader {
+  text-align: center;
+  margin-bottom: var(--spacing-3xl);
+}
+
+.pageTitle {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: var(--spacing-md);
+}
+
+.pageDescription {
+  font-size: 1.125rem;
+  color: var(--color-text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.connected {
+  color: var(--color-success);
+  font-weight: 600;
+}
+
+.warningBanner {
+  background: rgba(245, 158, 11, 0.15);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md) var(--spacing-lg);
+  text-align: center;
+  color: #f59e0b;
+  margin-bottom: var(--spacing-xl);
+}
+
+.marketStatus {
+  margin-bottom: var(--spacing-xl);
+}
+
+.statusCard {
+  padding: var(--spacing-lg);
+}
+
+.statusHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-md);
+}
+
+.statusHeader h2 {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.statusBadge {
+  padding: var(--spacing-xs) var(--spacing-md);
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.statusBadge.active {
+  background: rgba(34, 197, 94, 0.2);
+  color: var(--color-success);
+}
+
+.statusBadge.resolved {
+  background: rgba(107, 114, 128, 0.2);
+  color: var(--color-text-muted);
+}
+
+.statusDescription {
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.txStatus {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-md);
+  background: rgba(139, 92, 246, 0.15);
+  color: var(--color-primary);
+  text-align: center;
+  margin-bottom: var(--spacing-md);
+  font-size: 0.875rem;
+}
+
+.txStatus.success {
+  background: rgba(34, 197, 94, 0.15);
+  color: var(--color-success);
+}
+
+.txLink {
+  display: block;
+  text-align: center;
+  margin-top: var(--spacing-md);
+  color: var(--color-primary);
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+
+.txLink:hover {
+  text-decoration: underline;
+}
+
+.infoCard {
+  padding: var(--spacing-lg);
+}
+
+.infoSteps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.infoStep {
+  display: flex;
+  gap: var(--spacing-md);
+  align-items: flex-start;
+}
+
+.stepNumber {
+  width: 28px;
+  height: 28px;
+  background: var(--gradient-primary);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.875rem;
+  flex-shrink: 0;
+}
+
+.infoStep strong {
+  display: block;
+  margin-bottom: var(--spacing-xs);
+}
+
+.infoStep p {
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+/* Market Selector */
+.marketSelector {
+  margin-bottom: var(--spacing-xl);
+}
+
+.marketGrid {
+  display: flex;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+.marketCard {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.marketCard:hover {
+  border-color: var(--border-color-hover);
+  transform: translateY(-2px);
+}
+
+.marketCard.active {
+  border-color: var(--color-primary);
+  background: rgba(139, 92, 246, 0.1);
+}
+
+.marketIcon {
+  font-size: 1.5rem;
+}
+
+.marketName {
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+/* Main Grid Layout */
+.mainGrid {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: var(--spacing-xl);
+}
+
+.leftColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+.rightColumn {
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+}
+
+/* Balance Row */
+.balanceRow {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: rgba(139, 92, 246, 0.1);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--spacing-md);
+  font-size: 0.875rem;
+}
+
+.balanceValue {
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+/* Scenario Section */
+.scenarioSection {
+  margin-bottom: var(--spacing-3xl);
+}
+
+.sectionTitle {
+  font-size: 1.25rem;
+  margin-bottom: var(--spacing-lg);
+  color: var(--color-text-secondary);
+}
+
+.scenarioGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--spacing-md);
+}
+
+.scenarioButton {
+  position: relative;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  text-align: left;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  overflow: hidden;
+}
+
+.scenarioButton:hover {
+  border-color: var(--border-color-hover);
+  transform: translateY(-2px);
+}
+
+.scenarioButton.active {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 30px var(--color-primary-glow);
+}
+
+.scenarioLabel {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.scenarioDescription {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin-bottom: var(--spacing-sm);
+}
+
+.scenarioProbability {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing-xs);
+}
+
+.probabilityValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.probabilityLabel {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.probabilityBar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  background: var(--gradient-primary);
+  transition: width var(--transition-base);
+}
+
+/* Trading Grid */
+.tradingGrid {
+  display: grid;
+  grid-template-columns: 1fr 450px;
+  gap: var(--spacing-xl);
+  margin-bottom: var(--spacing-3xl);
+}
+
+/* Assets Section */
+.assetsSection {
+  min-width: 0;
+}
+
+.assetsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-md);
+}
+
+.assetCard {
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.assetCard.selected {
+  border-color: var(--color-primary);
+}
+
+.assetHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+.assetIcon {
+  width: 48px;
+  height: 48px;
+  background: var(--gradient-primary);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: var(--color-text-primary);
+}
+
+.assetInfo {
+  flex: 1;
+}
+
+.assetSymbol {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.assetName {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.priceSection {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.currentPrice,
+.conditionalPrice {
+  flex: 1;
+}
+
+.priceLabel {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  margin-bottom: var(--spacing-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.priceValue {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.priceValue.positive {
+  color: var(--color-success);
+}
+
+.priceValue.negative {
+  color: var(--color-error);
+}
+
+.arrow {
+  color: var(--color-text-muted);
+  font-size: 1.25rem;
+}
+
+.priceChangeBar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.priceChangeBar.positive {
+  background: rgba(34, 197, 94, 0.15);
+  color: var(--color-success);
+}
+
+.priceChangeBar.negative {
+  background: rgba(239, 68, 68, 0.15);
+  color: var(--color-error);
+}
+
+.changeIcon {
+  font-size: 0.875rem;
+}
+
+/* Trading Section */
+.tradingSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.orderBookCard,
+.tradingCard {
+  padding: var(--spacing-lg);
+}
+
+.cardTitle {
+  font-size: 1.125rem;
+  margin-bottom: var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cardSubtitle {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  font-weight: 400;
+}
+
+/* Order Book */
+.orderBook {
+  font-size: 0.8125rem;
+  font-family: 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+}
+
+.orderBookHeader {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm) 0;
+  color: var(--color-text-muted);
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: var(--spacing-sm);
+}
+
+.asks,
+.bids {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.orderRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-xs) 0;
+  position: relative;
+}
+
+.askPrice {
+  color: var(--color-error);
+}
+
+.bidPrice {
+  color: var(--color-success);
+}
+
+.askDepth,
+.bidDepth {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+.askDepth {
+  background: var(--color-error);
+}
+
+.bidDepth {
+  background: var(--color-success);
+}
+
+.spreadRow {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--spacing-sm) 0;
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  margin: var(--spacing-sm) 0;
+}
+
+.spreadLabel {
+  color: var(--color-text-muted);
+}
+
+.spreadValue {
+  color: var(--color-text-primary);
+}
+
+/* Trading Card */
+.orderTypeToggle {
+  display: flex;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-xs);
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+.orderTypeButton {
+  flex: 1;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.orderTypeButton.buyActive {
+  background: var(--color-success);
+  color: var(--color-text-primary);
+}
+
+.orderTypeButton.sellActive {
+  background: var(--color-error);
+  color: var(--color-text-primary);
+}
+
+.orderPreview {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-lg);
+  margin-bottom: var(--spacing-lg);
+  text-align: center;
+}
+
+.orderCondition {
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin-bottom: var(--spacing-xs);
+}
+
+.orderConditionIf {
+  font-size: 0.9375rem;
+  color: var(--color-text-secondary);
+}
+
+.inputGroup {
+  margin-bottom: var(--spacing-lg);
+}
+
+.inputLabel {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin-bottom: var(--spacing-sm);
+}
+
+.inputWrapper {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: var(--spacing-md);
+  color: var(--color-text-primary);
+  font-size: 1rem;
+  font-weight: 600;
+  outline: none;
+}
+
+.input:focus {
+  outline: none;
+}
+
+.inputSuffix {
+  padding: var(--spacing-md);
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.orderSummary {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--spacing-sm) 0;
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.summaryRow.totalRow {
+  border-top: 1px solid var(--border-color);
+  margin-top: var(--spacing-sm);
+  padding-top: var(--spacing-md);
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.positive {
+  color: var(--color-success);
+}
+
+.negative {
+  color: var(--color-error);
+}
+
+.orderNote {
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  margin-top: var(--spacing-md);
+}
+
+/* Education Section */
+.educationSection {
+  margin-top: var(--spacing-3xl);
+}
+
+.educationCard {
+  padding: var(--spacing-2xl);
+}
+
+.educationTitle {
+  font-size: 1.75rem;
+  text-align: center;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.benefitsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-xl);
+}
+
+.benefit {
+  text-align: center;
+}
+
+.benefitIcon {
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.benefitTitle {
+  font-size: 1.125rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.benefitDescription {
+  font-size: 0.9375rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .tradingGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .tradingSection {
+    flex-direction: row;
+  }
+  
+  .orderBookCard,
+  .tradingCard {
+    flex: 1;
+  }
+}
+
+@media (max-width: 1024px) {
+  .scenarioGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .assetsGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .tradingSection {
+    flex-direction: column;
+  }
+  
+  .benefitsGrid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 var(--spacing-md);
+  }
+  
+  .scenarioGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .priceSection {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+  
+  .arrow {
+    transform: rotate(90deg);
+  }
+}

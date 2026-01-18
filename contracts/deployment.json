@@ -1,0 +1,11 @@
+{
+  "network": "baseSepolia",
+  "chainId": 84532,
+  "deployer": "0x6339cca5F8e3dB912E4bCdCAAdB581d72459723D",
+  "contracts": {
+    "ConditionalToken": "0x0332d300346f536ae3eab1a276a30c72b3305833",
+    "ImpactMarket": "0x904bf873e720090b941481ea9cd7818e5495baf5",
+    "DecisionMarket": "0x8915e58e3bc2dc5e42b1169b8f783cc2ea624d48"
+  },
+  "timestamp": "2026-01-18T14:38:05.679Z"
+}

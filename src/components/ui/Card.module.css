@@ -1,0 +1,35 @@
+.card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+  transition: all var(--transition-base);
+}
+
+.card:hover {
+  border-color: var(--border-color-hover);
+}
+
+/* Variants */
+.default {
+  box-shadow: var(--shadow-card);
+}
+
+.glow {
+  box-shadow: var(--shadow-glow), var(--shadow-card);
+}
+
+.glow:hover {
+  box-shadow: 0 0 60px rgba(139, 92, 246, 0.25), var(--shadow-lg);
+}
+
+.gradient {
+  background: var(--gradient-card), var(--glass-bg);
+  box-shadow: var(--shadow-card);
+}
+
+.gradient:hover {
+  background: var(--gradient-glow), var(--glass-bg);
+}
